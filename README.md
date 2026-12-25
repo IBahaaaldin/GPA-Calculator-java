@@ -87,15 +87,19 @@ gpa-calculator-java/
 
 ### Compile & Run CLI:
 ```bash
-javac GPACalculator.java
-java GPACalculator
+javac -d out src/GPACalculator.java
+java -cp out GPACalculator
 ```
 
 ### Compile & Run GUI:
 ```bash
-javac GPACalculatorGUI.java
-java GPACalculatorGUI
+javac -d out src/GPACalculatorGUI.java
+java -cp out GPACalculatorGUI
 ```
+
+Run these from the project folder. You need a JDK, version 9 or newer.
+
+Both versions read `courses.csv` from the folder you run them in. To try the sample data, copy it there first: `cp data/courses.csv .`
 
 ---
 
